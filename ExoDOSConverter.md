@@ -1,8 +1,6 @@
 Welcome to the ExoDOSConverter wiki!
 
-# ExoDOSConverter
-
-a custom converter of the ExoDOS collection v4 to several EmulationStation and/or Linux based distributions format :
+ExoDOSConverter is a custom converter of the ExoDOS collection v4 to several EmulationStation and/or Linux based distributions format :
 
     Recalbox
     Batocera
