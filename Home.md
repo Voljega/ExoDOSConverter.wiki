@@ -1,6 +1,6 @@
 Welcome to the ExoDOSConverter wiki!
 
-ExoDOSConverter
+# ExoDOSConverter
 
 a custom converter of the ExoDOS collection v4 to several EmulationStation and/or Linux based distributions format :
 
@@ -10,7 +10,7 @@ a custom converter of the ExoDOS collection v4 to several EmulationStation and/o
     OpenDingux (both SimpleMenu / Esoteric flavours) with mapping for RG350
     MiSTer (in the future)
 
-ExoDOS
+## ExoDOS
 
 https://www.retro-exo.com
 
@@ -18,3 +18,16 @@ For those of you for which this name doesn't mean anything, ExoDOS Collection is
 
 Before using this tool, don't forget to install the collection with its setup.bat
 
+## The Tool
+
+ExoDOSConverter is a rework with GUI of an old project of mine, and the aim is to fully support ExoDOS v5 and ExoWin3x v2 when they are released.
+For now the tool works with current versions of the collection
+
+The aim of this tool is to convert any selection of games of the ExoDOS collection to emulationstation / basic dosbox for linux format, so that in can be used on Retropie on any other like minded distribution.
+
+The conversion should cover the following :
+ - conversion of the game to a correct format, including dosbox.cfg and dosbox.bat
+ - scrapping of the game metadata, including front boxart and manuals
+
+As the ExoDOSCollection itself uses a lot of `.bat` script and other Windows-only features, this tool will also be windows only.
+This might evolve is some workaround are found to fully exploit this on Linux on other OSes
