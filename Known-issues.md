@@ -8,7 +8,7 @@ The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\11thHour` 
 ```
 [autoexec]
 mount c .\Games\
-@imgmount d ".\Games\11thhour\discs\1.cue" ".\Games\11thhour\discs\2.cue" ".\Games\11thhour\discs\3.cue" ".\Games\11thhour\discs\4.cue" -t iso
+@imgmount d ".\Games\'11thHour'\discs\1.cue" ".\Games\'11thHour'\discs\2.cue" ".\Games\'11thHour'\discs\3.cue" ".\Games\'11thHour'\discs\4.cue" -t iso
 cd ..
 @c:
 @echo off
