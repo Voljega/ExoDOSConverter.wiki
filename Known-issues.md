@@ -44,7 +44,7 @@ cls
 exit
 ```
 
-#### Sooty and Sweep(1992)
+#### Sooty and Sweep (1992)
 
 The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\SootySwe` of the collection can be fixed like that to pass generation:
 ```
