@@ -44,6 +44,19 @@ cls
 exit
 ```
 
+#### Sooty and Sweep(1992)
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\SootySwe` of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+@mount c .\Games\SootySwe
+c:
+@imgmount a sooty.img -t floppy
+a:
+sooty
+exit
+```
+
 #### Enterprise (1989)
 
 An extra imgmount command is used which shouldn't be here
