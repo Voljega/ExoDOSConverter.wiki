@@ -4,11 +4,11 @@ A few games in eXoDOS v4 have some conversion issues with this tool.
 
 The generation autodetects some error but the game actually should run fine.
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\11thHour` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\11thHour` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-mount c .\Games\
-@imgmount d ".\Games\11thHour\discs\1.cue" ".\Games\11thHour\discs\2.cue" ".\Games\11thHour\discs\3.cue" ".\Games\11thHour\discs\4.cue" -t iso
+mount c .\eXoDOS\
+@imgmount d ".\eXoDOS\11thHour\discs\1.cue" ".\eXoDOS\11thHour\discs\2.cue" ".\eXoDOS\11thHour\discs\3.cue" ".\eXoDOS\11thHour\discs\4.cue" -t iso
 cd ..
 @c:
 @echo off
@@ -31,12 +31,12 @@ Then recompress folder `PimPam` and rename the zip as `Pim-Pam-Pum (1992).zip`
 
 This floppy version uses the CD of the CD version
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\KCDFlop` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\KCDFlop` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
 cd ..
 @cd ..
-@mount c .\Games\
+@mount c .\eXoDOS\
 @c:
 cls
 @cd kcdflop
@@ -46,10 +46,10 @@ exit
 
 #### Sooty and Sweep (1992)
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\SootySwe` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\SootySwe` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-@mount c .\Games\SootySwe
+@mount c .\eXoDOS\SootySwe
 c:
 @imgmount a sooty.img -t floppy
 a:
@@ -61,10 +61,10 @@ exit
 
 An extra imgmount command is used which shouldn't be here
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\Enterp89` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\Enterp89` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-mount c .\Games\Enterp89
+mount c .\eXoDOS\Enterp89
 c:
 @cls
 @boot ENTERPRI.IMG -l a
@@ -85,12 +85,12 @@ Then recompress folder `zombvill` and rename the zip as `Zombieville (1997).zip`
 
 Typo in the `dosbox.conf` for the game
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\DasHexag` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\DasHexag` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
 echo off
-mount c .\Games\DasHexag
-imgmount d ".\Games\DasHexag\CD\HEXAGON_CD1.iso" ".\Games\DasHexag\CD\HEXAGON_CD2.iso" -t cdrom
+mount c .\eXoDOS\DasHexag
+imgmount d ".\eXoDOS\DasHexag\CD\HEXAGON_CD1.iso" ".\eXoDOS\DasHexag\CD\HEXAGON_CD2.iso" -t cdrom
 c:
 @cd HEXAGON
 cls
@@ -106,10 +106,10 @@ exit
 
 #### Mathology (1993)
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\matholog` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\matholog` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-@mount c .\Games\matholog
+@mount c .\eXoDOS\matholog
 @imgmount a .\floppy\Disk1.IMA -t floppy
 c:
 cls
@@ -126,11 +126,11 @@ exit
 One of the paths in `dosbox.conf` of the game doesn't use the right case.  
 However, the converted game should run fine in DOSBox
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\burger` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\burger` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-@mount c .\Games\BURGER
-imgmount d .\Games\burger\cd\DBURGER.cue -t cdrom
+@mount c .\eXoDOS\BURGER
+imgmount d .\eXoDOS\burger\cd\DBURGER.cue -t cdrom
 @c:
 cd burger
 cls
@@ -140,10 +140,10 @@ exit
 
 #### Touchdown Football (1984) (Linux only)
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\Touchdow` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\Touchdow` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-mount c .\Games\Touchdow
+mount c .\eXoDOS\Touchdow
 c:
 cd Touchdow
 cls
@@ -156,11 +156,11 @@ exit
 One of the paths in `dosbox.conf` of the game doesn't use the right case.  
 However, the converted game should run fine in DOSBox
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\Games\!dos\panoplia` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\panoplia` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-mount c .\Games\Panoplia
-imgmount a .\Games\panoplia\floppy\panoplia.ima -t floppy
+mount c .\eXoDOS\Panoplia
+imgmount a .\eXoDOS\panoplia\floppy\panoplia.ima -t floppy
 c:
 cd panoplia
 @cls
