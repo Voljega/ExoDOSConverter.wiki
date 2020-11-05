@@ -77,7 +77,7 @@ exit
 
 The `imgmount` line in the `dosbox.conf` is missing a space and there a extra space between the two first cds
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\SootySwe` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\Phantasm` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
 echo off
