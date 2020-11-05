@@ -84,11 +84,11 @@ Unzip the `Spheroids (1993).zip` archive, replace the first part of the content 
 ```
 echo off
 cls
-if exist PSMCFG.DAT goto play_game
-psmcfg
-if exist PSMCFG.DAT goto play_game
+if exist PSMCFG2.DAT goto play_game
+psmcfg2
+if exist PSMCFG2.DAT goto play_game
 echo y
-echo Sie mussen zuerst "PSMCFG.EXE" aufrufen, um die Soundkarte einzustellen!
+echo Sie mussen zuerst "PSMCFG2.EXE" aufrufen, um die Soundkarte einzustellen!
 echo y
 goto end_of_batch
 ```
