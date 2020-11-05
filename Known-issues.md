@@ -75,14 +75,14 @@ exit
 
 #### Phantasmagoria (1995)
 
-The `imgmount` line in the `dosbox.conf` is missing a space
+The `imgmount` line in the `dosbox.conf` is missing a space and there a extra space between the two first cds
 
 The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\SootySwe` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
 echo off
 mount c .\eXoDOS\Phantasm
-imgmount d ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD1.iso"  ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD2.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD3.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD4.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD5.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD6.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD7.iso" -t cdrom
+imgmount d ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD1.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD2.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD3.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD4.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD5.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD6.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD7.iso" -t cdrom
 c:
 cls
 echo.
