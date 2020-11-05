@@ -39,17 +39,21 @@ exit
 #### Freakout (1992)
 
 The archive of the game contains a `FREAKOUT.BAT` file with some bad characters in it.  
-Unzip the `Freak Out (1992).zip` archive, replace the first part of the content of `FREAKOUT.BAT` with this (down to not included :play_game:) :
+Unzip the `Freak Out (1992).zip` archive, replace the content of `FREAKOUT.BAT` with this :
 ```
 echo off
 cls
 if exist PSMCFG.DAT goto play_game
 psmcfg
 if exist PSMCFG.DAT goto play_game
-echo y
-echo Sie mussen zuerst "PSMCFG.EXE" aufrufen, um die Soundkarte einzustellen!
-echo y
+echo
+echo Please execute "PSMCFG.EXE" to configure soundcard
+echo
 goto end_of_batch
+:play_game
+ftprog
+:end_of_batch
+
 ```
 Then recompress folder `FreakOut` and rename the zip as `Freak Out (1992).zip`
 
@@ -80,17 +84,21 @@ Then recompress folder `PimPam` and rename the zip as `Pim-Pam-Pum (1992).zip`
 #### Spheroids (1993)
 
 The archive of the game contains a `SPHEROID.BAT` file with some bad characters in it.  
-Unzip the `Spheroids (1993).zip` archive, replace the first part of the content of `SPHEROID.BAT` with this (down to not included :play_game:) :
+Unzip the `Spheroids (1993).zip` archive, replace the content of `SPHEROID.BAT` with this :
 ```
 echo off
 cls
 if exist PSMCFG2.DAT goto play_game
 psmcfg2
 if exist PSMCFG2.DAT goto play_game
-echo y
-echo Sie mussen zuerst "PSMCFG2.EXE" aufrufen, um die Soundkarte einzustellen!
-echo y
+echo
+echo Please execute "PSMCFG2.EXE" to configure soundcard
+echo
 goto end_of_batch
+:play_game
+ssprog %1 %2 %3 %4 %5 %6 %7 %8 %9
+:end_of_batch
+
 ```
 Then recompress folder `Spheroid` and rename the zip as `Spheroids (1993).zip`
 
