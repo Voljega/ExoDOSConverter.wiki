@@ -21,42 +21,6 @@ pause
 exit
 ```
 
-#### Pim-Pam-Pum (1992)
-
-The archive of the game contains some strange file with a special character at the beginning which seems to be unused by the game.
-Unzip the `Pim-Pam-Pum (1992).zip` archive, suppress the file (named eihter `_EC.SAM` or some variation with a special character instead of `_`).
-Then recompress folder `PimPam` and rename the zip as `Pim-Pam-Pum (1992).zip`
-
-#### BAT 2 - The Koshan Conspiracy (1992).zip
-
-This floppy version uses the CD of the CD version
-
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\KCDFlop` of the collection can be fixed like that to pass generation:
-```
-[autoexec]
-cd ..
-@cd ..
-@mount c .\eXoDOS\
-@c:
-cls
-@cd kcdflop
-@koshan.com
-exit
-```
-
-#### Sooty and Sweep (1992)
-
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\SootySwe` of the collection can be fixed like that to pass generation:
-```
-[autoexec]
-@mount c .\eXoDOS\SootySwe
-c:
-@imgmount a sooty.img -t floppy
-a:
-sooty
-exit
-```
-
 #### Enterprise (1989)
 
 An extra imgmount command is used which shouldn't be here
@@ -71,6 +35,80 @@ c:
 exit
 ```
 
+
+#### Freakout (1992)
+
+The archive of the game contains a `FREAKOUT.BAT` file with some bad characters in it.  
+Unzip the `Freak Out (1992).zip` archive, replace the first part of the content of `FREAKOUT.BAT` with this (down to not included :play_game:) :
+```
+echo off
+cls
+if exist PSMCFG.DAT goto play_game
+psmcfg
+if exist PSMCFG.DAT goto play_game
+echo y
+echo Sie mussen zuerst "PSMCFG.EXE" aufrufen, um die Soundkarte einzustellen!
+echo y
+goto end_of_batch
+```
+Then recompress folder `FreakOut` and rename the zip as `Freak Out (1992).zip`
+
+
+#### Full Metal Planet (1990)
+
+An extra imgmount command is used which shouldn't be here
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\fullmeta` of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\fullmeta
+c:
+cd fmp
+cls
+@fmp
+exit
+```
+
+
+#### Pim-Pam-Pum (1992)
+
+The archive of the game contains some strange file with a special character at the beginning which seems to be unused by the game.
+Unzip the `Pim-Pam-Pum (1992).zip` archive, suppress the file (named eihter `_EC.SAM` or some variation with a special character instead of `_`).
+Then recompress folder `PimPam` and rename the zip as `Pim-Pam-Pum (1992).zip`
+
+
+#### Spheroids (1993)
+
+The archive of the game contains a `SPHEROID.BAT` file with some bad characters in it.  
+Unzip the `Spheroids (1993).zip` archive, replace the first part of the content of `SPHEROID.BAT` with this (down to not included :play_game:) :
+```
+echo off
+cls
+if exist PSMCFG.DAT goto play_game
+psmcfg
+if exist PSMCFG.DAT goto play_game
+echo y
+echo Sie mussen zuerst "PSMCFG.EXE" aufrufen, um die Soundkarte einzustellen!
+echo y
+goto end_of_batch
+```
+Then recompress folder `Spheroid` and rename the zip as `Spheroids (1993).zip`
+
+
+
+#### Sooty and Sweep (1992)
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\SootySwe` of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+@mount c .\eXoDOS\SootySwe
+c:
+@imgmount a sooty.img -t floppy
+a:
+sooty
+exit
+```
+
 #### Zombieville (1997)
 
 The game is fine but the cue file are not properly recognized by the converter
@@ -79,46 +117,6 @@ For `Zombieville.Cd1Of2.cue` : `FILE "Zombieville.Cd1Of2.bin" BINARY`
 For `Zombieville.Cd2Of2.cue` : `FILE "Zombieville.Cd2Of2.bin" BINARY`
 
 Then recompress folder `zombvill` and rename the zip as `Zombieville (1997).zip`
-
-
-#### Das Hexagon-Kartell
-
-Typo in the `dosbox.conf` for the game
-
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\DasHexag` of the collection can be fixed like that to pass generation:
-```
-[autoexec]
-echo off
-mount c .\eXoDOS\DasHexag
-imgmount d ".\eXoDOS\DasHexag\CD\HEXAGON_CD1.iso" ".\eXoDOS\DasHexag\CD\HEXAGON_CD2.iso" -t cdrom
-c:
-@cd HEXAGON
-cls
-echo.
-echo This game spans 2 CDs. Press Ctrl+F4 when prompted to switch to the next disc.
-echo.
-pause
-cls
-@call HEXAGON
-exit
-```
-
-
-#### Mathology (1993)
-
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\matholog` of the collection can be fixed like that to pass generation:
-```
-[autoexec]
-@mount c .\eXoDOS\matholog
-@imgmount a .\floppy\Disk1.IMA -t floppy
-c:
-cls
-SBFMDRV.COM
-cd mathlogy
-cls
-@call math
-exit
-```
 
 
 #### Orion Burger (1996) (Linux only)
