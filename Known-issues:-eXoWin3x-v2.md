@@ -2,7 +2,7 @@
 
 The generation autodetects some error which might prevent the the game from running fine.
 
-The [autoexec] part of dosbox.conf file in the eXoDOS\eXoWin3x\!win3x\TitMyst of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoWin3x\!win3x\TitMyst` of the collection can be fixed like that to pass generation:
 
 ```
 [autoexec]
@@ -20,7 +20,7 @@ exit
 
 The generation autodetects an error which should not prevent the game from running fine.
 
-The [autoexec] part of dosbox.conf file in the eXoDOS\eXoWin3x\!win3x\HarpC95 of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoWin3x\!win3x\HarpC95` of the collection can be fixed like that to pass generation:
 
 ```
 [autoexec]
@@ -37,7 +37,7 @@ exit
 
 The generation autodetects an error which should not prevent the game from running fine.
 
-The [autoexec] part of dosbox.conf file in the eXoDOS\eXoWin3x\!win3x\KQ73x of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoWin3x\!win3x\KQ73x` of the collection can be fixed like that to pass generation:
 
 ```
 [autoexec]
