@@ -5,10 +5,8 @@ Due to inconsistencies in the images naming, duplicate `C64 Dreams\Images\C64 Dr
 
 #### Crystal Fever
 Replace the content of `C64 Dreams\C64 Dreams\Games\Crystal Fever\Crystal Fever.m3u` by:
-```
-Disk1.d64
-Levels.d64
-```
+```Disk1.d64
+Levels.d64```
 
 #### Energy Manager
 `C64 Dreams\C64 Dreams\Games\Energy Manager\Energy Manager.m3u` contains non-existing disks, replace its content by
