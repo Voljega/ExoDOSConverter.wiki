@@ -41,7 +41,6 @@ The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\brixII` fold
 ```
 [autoexec]
 mount c .\eXoDOS\brixII
-# imgmount d .\eXoDOS\brixII\RLOFT2.ISO -t cdrom
 c:
 TURBOKEY A1
 @cls
@@ -73,7 +72,6 @@ The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\EscMars` fol
 ```
 [autoexec]
 mount c .\eXoDOS\EscMars
-# imgmount d .\eXoDOS\WolfROTT\cd -t cdrom
 c:
 @cls
 @call MARS-ESC
@@ -88,7 +86,6 @@ The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\ExtVelo` fol
 ```
 [autoexec]
 mount c .\eXoDOS\ExtVelo 
-# imgmount d .\eXoDOS\ExtVelo\cd -t cdrom 
 c: 
 cls 
 @call start 
@@ -97,7 +94,7 @@ exit
 
 #### F-15 Strike Eagle (1985)
 
-An extra mount command is used which shouldn't be here, as the corresponding floppy doesn't exist
+The way the C mount is written is not compatible with the converter
 
 The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\f15se` folder of the collection can be fixed like that to pass generation:
 ```
@@ -105,7 +102,7 @@ The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\f15se` folde
 mount c .\eXoDOS\f15se\
 c:
 cls
-@boot ega.img -l a
+@boot .\floppy\ega.img -l a
 exit
 ```
 
