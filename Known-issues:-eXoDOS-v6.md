@@ -122,69 +122,62 @@ cls
 exit
 ```
 
-#### Phantasmagoria (1995)
+#### Kaiser Deluxe (1995)
 
-The `imgmount` line in the `dosbox.conf` is missing a space and there a extra space between the two first cds
+An extra imgmount command is used which shouldn't be here, as the corresponding cd doesn't exist
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\Phantasm` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\kaisdlx` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-echo off
-mount c .\eXoDOS\Phantasm
-imgmount d ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD1.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD2.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD3.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD4.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD5.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD6.iso" ".\eXoDOS\Phantasm\CD\Phantasmagoria_CD7.iso" -t cdrom
+@mount c .\eXoDOS\kaisdlx
 c:
 cls
-echo.
-echo This game spans 7 discs. When prompted to change CD's, press
-echo Ctrl-F4. Each time you press these keys, it will load the next
-echo disc in order. Disc 1 is already loaded, so it will change to
-echo disc 2, then disc 3, etc...
-echo.
-pause
+@cd
+@kaiser
+exit
+```
+
+#### Marble Master (1997)
+
+An extra imgmount command is used which shouldn't be here, as the corresponding cd doesn't exist
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\marbmast` of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\marbmast
+@c:
+cls
 @call run
 exit
 ```
 
-#### Pim-Pam-Pum (1992)
+#### The New Print Shop Companion (1994)
 
-The archive of the game contains some strange file with a special character at the beginning which seems to be unused by the game.
-Unzip the `Pim-Pam-Pum (1992).zip` archive, suppress the file (named eihter `_EC.SAM` or some variation with a special character instead of `_`).
-Then recompress folder `PimPam` and rename the zip as `Pim-Pam-Pum (1992).zip`
+Several extra mount command are used which can't be converted properly
 
-
-#### Spheroids (1993)
-
-The archive of the game contains a `SPHEROID.BAT` file with some bad characters in it.  
-Unzip the `Spheroids (1993).zip` archive, replace the content of `SPHEROID.BAT` with this :
-```
-echo off
-cls
-if exist PSMCFG2.DAT goto play_game
-psmcfg2
-if exist PSMCFG2.DAT goto play_game
-echo
-echo Please execute "PSMCFG2.EXE" to configure soundcard
-echo
-goto end_of_batch
-:play_game
-ssprog %1 %2 %3 %4 %5 %6 %7 %8 %9
-:end_of_batch
-
-```
-Then recompress folder `Spheroid` and rename the zip as `Spheroids (1993).zip`
-
-
-
-#### Sooty and Sweep (1992)
-
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\SootySwe` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\NewPSC` folder of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-@mount c .\eXoDOS\SootySwe
+imgmount a .\eXoDOS\NewPSC\floppy\INST31.IMA .\eXoDOS\NewPSC\floppy\DATA31.IMA .\eXoDOS\NewPSC\floppy\PROG31.IMA -t floppy
+mount c .\eXoDOS\NewPSC
 c:
-@imgmount a sooty.img -t floppy
-a:
-sooty
+cd NEWPSC
+@cls
+@psc
+exit
+```
+
+#### Operation Just Because (1995)
+
+An extra imgmount command is used which shouldn't be here, as the corresponding cd doesn't exist
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\OpJusBec` of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\OpJuBec
+c:
+@cls
+@ojb
 exit
 ```
 
