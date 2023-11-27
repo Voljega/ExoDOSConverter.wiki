@@ -1,71 +1,123 @@
-A few games in eXoDOS v4 have some conversion issues with this tool.
+A few games in eXoDOS v6 have some conversion issues with this tool.
 
-#### The 11th Hour (1995)
+#### Airlines (1994)
 
-The generation autodetects some error but the game actually should run fine.
+An extra mount command is used which shouldn't be here, as the corresponding floppy doesn't exist
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\11thHour` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\Airlines` folder of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-mount c .\eXoDOS\
-@imgmount d ".\eXoDOS\11thHour\discs\1.cue" ".\eXoDOS\11thHour\discs\2.cue" ".\eXoDOS\11thHour\discs\3.cue" ".\eXoDOS\11thHour\discs\4.cue" -t iso
-cd ..
-@c:
-@echo off
+mount c .\eXoDOS\Airlines
+# mount a .\eXoDOS\Airlines\floppy -t floppy
+c:
+cd Airlines
 cls
-echo.
-echo Press Ctrl-F4 when prompted to switch CD's.
-echo.
-pause
-@call run
+@call AIRLINES
 exit
 ```
 
-#### Enterprise (1989)
+#### Bible Adventures (1994)
 
-An extra imgmount command is used which shouldn't be here
+An extra mount command is used which shouldn't be here, as the corresponding floppy doesn't exist
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\Enterp89` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\BibleAdv` folder of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
-mount c .\eXoDOS\Enterp89
+mount c .\eXoDOS\BibleAdv
+# mount a .\eXoDOS\BibleAdv\floppy -t floppy
+imgmount d .\eXoDOS\BibleAdv\cd\Bible_Adventures.cue -t cdrom
+c:
+cd biblea
+cls
+@biblea
+exit
+```
+
+#### brixII (1990)
+
+An extra imgmount command is used which shouldn't be here, as the corresponding cd doesn't exist
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\brixII` folder of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\brixII
+# imgmount d .\eXoDOS\brixII\RLOFT2.ISO -t cdrom
+c:
+TURBOKEY A1
+@cls
+@BRIX2
+exit
+```
+
+#### Drakkar (1989)
+
+The configuration part seems to reference the wrong game.
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\Drakk89` folder of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+@echo off
+mount c .\eXoDOS\Drakk89
+imgmount a .\eXoDOS\Drakk89\disk.img -t floppy
 c:
 @cls
-@boot ENTERPRI.IMG -l a
+call run.bat
 exit
 ```
 
+#### Escape from Mars (1984)
 
-#### Freakout (1992)
+An extra imgmount command is used which shouldn't be here, as the corresponding cd doesn't exist
 
-The archive of the game contains a `FREAKOUT.BAT` file with some bad characters in it.  
-Unzip the `Freak Out (1992).zip` archive, replace the content of `FREAKOUT.BAT` with this :
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\EscMars` folder of the collection can be fixed like that to pass generation:
 ```
-echo off
+[autoexec]
+mount c .\eXoDOS\EscMars
+# imgmount d .\eXoDOS\WolfROTT\cd -t cdrom
+c:
+@cls
+@call MARS-ESC
+exit
+```
+
+#### Extreme Velocity (1995)
+
+An extra imgmount command is used which shouldn't be here, as the corresponding cd doesn't exist
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\ExtVelo` folder of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\ExtVelo 
+# imgmount d .\eXoDOS\ExtVelo\cd -t cdrom 
+c: 
+cls 
+@call start 
+exit
+```
+
+#### F-15 Strike Eagle (1985)
+
+An extra mount command is used which shouldn't be here, as the corresponding floppy doesn't exist
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\f15se` folder of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\f15se\
+c:
 cls
-if exist PSMCFG.DAT goto play_game
-psmcfg
-if exist PSMCFG.DAT goto play_game
-echo
-echo Please execute "PSMCFG.EXE" to configure soundcard
-echo
-goto end_of_batch
-:play_game
-ftprog
-:end_of_batch
-
+@boot ega.img -l a
+exit
 ```
-Then recompress folder `FreakOut` and rename the zip as `Freak Out (1992).zip`
-
 
 #### Full Metal Planet (1990)
 
-An extra imgmount command is used which shouldn't be here
+An extra mount command is used which shouldn't be here
 
-The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\fullmeta` of the collection can be fixed like that to pass generation:
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXo\!dos\fullmeta` of the collection can be fixed like that to pass generation:
 ```
 [autoexec]
 mount c .\eXoDOS\fullmeta
+# mount a .\eXoDOS\fullmeta\floppy -t floppy
 c:
 cd fmp
 cls
