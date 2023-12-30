@@ -180,6 +180,20 @@ c:
 @ojb
 exit
 ```
+#### TNM 7 Second Edition (2018)
+
+An extra mount command is used which shouldn't be here, as the corresponding file doesn't exist
+
+The `[autoexec]` part of `dosbox.conf` file in the `eXoDOS\eXoDOS\!dos\TNM7SE` of the collection can be fixed like that to pass generation:
+```
+[autoexec]
+mount c .\eXoDOS\TNM7SE
+c:
+cd TNM7SE
+cls
+@TNM
+exit
+```
 
 #### Zombieville (1997)
 
@@ -189,7 +203,6 @@ For `Zombieville.Cd1Of2.cue` : `FILE "Zombieville.Cd1Of2.bin" BINARY`
 For `Zombieville.Cd2Of2.cue` : `FILE "Zombieville.Cd2Of2.bin" BINARY`
 
 Then recompress folder `zombvill` and rename the zip as `Zombieville (1997).zip`
-
 
 #### Orion Burger (1996) (Linux only)
 
